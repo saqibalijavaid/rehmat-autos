@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="The team — placeholder">
+  <title>The team — placeholder</title>
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#e4e9ef" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#f5f7f9"/>
+  <rect width="800" height="600" fill="url(#hatch)"/>
+  <rect x="0.5" y="0.5" width="799" height="599" fill="none" stroke="#dde3ea" stroke-width="1"/>
+  <g transform="translate(300 174) scale(8.333333333333334)" fill="none" stroke="#94a5c0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="9" cy="8.6" r="3.1"/><path d="M3.2 20c0-3.2 2.6-5.8 5.8-5.8s5.8 2.6 5.8 5.8"/><circle cx="17" cy="9.6" r="2.3"/><path d="M15 14.6c2.4-.6 5 1.1 5 4.4"/>
+  </g>
+  <g font-family="Montserrat, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="428" font-size="26" font-weight="600" fill="#1b2a4a" letter-spacing="0.5">The team</text>
+    <text x="400" y="462" font-size="14" font-weight="600" fill="#b45309" letter-spacing="2.6">CLIENT PHOTO NEEDED</text>
+  </g>
+  <path d="M28 28 h34 M28 28 v34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
+  <path d="M772 572 h-34 M772 572 v-34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
+</svg>

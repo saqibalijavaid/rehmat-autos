@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Engine assembly — placeholder">
+  <title>Engine assembly — placeholder</title>
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#e4e9ef" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#f5f7f9"/>
+  <rect width="800" height="600" fill="url(#hatch)"/>
+  <rect x="0.5" y="0.5" width="799" height="599" fill="none" stroke="#dde3ea" stroke-width="1"/>
+  <g transform="translate(300 174) scale(8.333333333333334)" fill="none" stroke="#94a5c0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3.5 10.5h2.2V8.2h4.1V6h5.4v2.2h2.1l1 2.3h2.2v5.3h-2.2v2.4H6.8v-2.4H3.5z"/><path d="M9.6 10.6v4.6M13.2 10.6v4.6M16.8 10.6v4.6"/>
+  </g>
+  <g font-family="Montserrat, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="428" font-size="26" font-weight="600" fill="#1b2a4a" letter-spacing="0.5">Engine assembly</text>
+    <text x="400" y="462" font-size="14" font-weight="600" fill="#b45309" letter-spacing="2.6">PHOTO TO FOLLOW</text>
+  </g>
+  <path d="M28 28 h34 M28 28 v34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
+  <path d="M772 572 h-34 M772 572 v-34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
+</svg>

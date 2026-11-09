@@ -1,0 +1,272 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Rehmat Autos — design tokens
+   Palette taken from the client's flyer: teal/cyan accent, deep navy,
+   white and very light grey surfaces. WhatsApp green is reserved for
+   WhatsApp actions and used nowhere else.
+   --------------------------------------------------------------------------- */
+
+@theme {
+  /* Navy — the ink of the whole site */
+  --color-navy-50: #f2f5fa;
+  --color-navy-100: #e2e8f2;
+  --color-navy-200: #c3cedf;
+  --color-navy-300: #94a5c0;
+  --color-navy-400: #5d719a;
+  --color-navy-500: #3a4f7a;
+  --color-navy-600: #26385c;
+  --color-navy-700: #1b2a4a;
+  --color-navy-800: #15213a;
+  --color-navy-900: #0f182b;
+
+  /* Teal — accent, from the flyer's diamond */
+  --color-teal-50: #eaf7fa;
+  --color-teal-100: #cfeef4;
+  --color-teal-200: #9adce8;
+  --color-teal-300: #5fc4d7;
+  --color-teal-400: #2faac3;
+  --color-teal-500: #1a9bb5;
+  --color-teal-600: #157f96;
+  --color-teal-700: #126374;
+
+  /* Surfaces */
+  --color-surface: #ffffff;
+  --color-surface-2: #f5f7f9;
+  --color-surface-3: #eceff3;
+
+  /* Hairlines — the site leans on rules, not shadows */
+  --color-line: #dde3ea;
+  --color-line-strong: #c3cedf;
+
+  /* WhatsApp. WhatsApp only. */
+  --color-wa: #25d366;
+  --color-wa-dark: #1dad53;
+
+  /* Amber for visible TODO / unconfirmed data */
+  --color-flag: #b45309;
+  --color-flag-bg: #fef6e7;
+
+  --font-display: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-urdu: var(--font-nastaliq), "Noto Nastaliq Urdu", serif;
+
+  --radius-xs: 2px;
+  --radius-sm: 3px;
+  --radius-md: 5px;
+
+  --ease-out-soft: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+/* --------------------------------------------------------------------------- */
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+
+  body {
+    background: var(--color-surface);
+    color: var(--color-navy-700);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-navy-800);
+    letter-spacing: -0.015em;
+    text-wrap: balance;
+  }
+
+  /* Urdu: Nastaliq needs far more vertical room than a Latin face. */
+  [dir="rtl"] body,
+  [dir="rtl"] h1,
+  [dir="rtl"] h2,
+  [dir="rtl"] h3,
+  [dir="rtl"] h4,
+  [dir="rtl"] p,
+  [dir="rtl"] li,
+  [dir="rtl"] label,
+  [dir="rtl"] button,
+  [dir="rtl"] a,
+  [dir="rtl"] input,
+  [dir="rtl"] select,
+  [dir="rtl"] textarea {
+    font-family: var(--font-urdu);
+    letter-spacing: normal;
+  }
+
+  /* Latin runs inside Urdu text (660cc, 2005–2025, VVT-i) stay legible. */
+  [dir="rtl"] .latin {
+    font-family: var(--font-sans);
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-teal-500);
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+
+  ::selection {
+    background: var(--color-teal-200);
+    color: var(--color-navy-800);
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Utilities — drawn, not downloaded. No gradient meshes anywhere.
+   --------------------------------------------------------------------------- */
+
+@utility rule-grid {
+  /* Faint technical grid for the hero. Hairlines, 1px, at low opacity. */
+  background-image:
+    linear-gradient(to right, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+@utility hatch {
+  /* Diagonal hatch for empty image slots — reads as "photo goes here". */
+  background-image: repeating-linear-gradient(
+    -45deg,
+    var(--color-surface-3) 0 1px,
+    transparent 1px 9px
+  );
+}
+
+@utility eyebrow {
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  /* teal-700, not the brand teal-500 — small uppercase text needs the
+     contrast. teal-500 is 3.3:1 on white; this is 6.9:1. */
+  color: var(--color-teal-700);
+}
+
+@utility eyebrow-light {
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-teal-300);
+}
+
+/* Urdu eyebrows: uppercase and wide tracking do nothing for Nastaliq. */
+[dir="rtl"] .eyebrow,
+[dir="rtl"] .eyebrow-light {
+  font-family: var(--font-urdu);
+  text-transform: none;
+  letter-spacing: normal;
+  font-size: 0.8125rem;
+}
+
+@utility fluid-h1 {
+  font-size: clamp(2rem, 1.3rem + 3.4vw, 3.5rem);
+  line-height: 1.06;
+  font-weight: 700;
+}
+
+@utility fluid-h2 {
+  font-size: clamp(1.5rem, 1.15rem + 1.6vw, 2.125rem);
+  line-height: 1.14;
+  font-weight: 700;
+}
+
+@utility fluid-h3 {
+  font-size: clamp(1.0625rem, 0.95rem + 0.5vw, 1.3125rem);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+/* Reveal-on-scroll, kept to opacity + 8px so it never feels like a template. */
+@utility reveal {
+  opacity: 0;
+  transform: translateY(8px);
+  transition:
+    opacity 0.5s var(--ease-out-soft),
+    transform 0.5s var(--ease-out-soft);
+}
+
+@utility reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* ---------------------------------------------------------------------------
+   Urdu metrics.
+
+   These sit OUTSIDE @layer, on purpose. Nastaliq's ascenders and descenders
+   are far taller than any Latin face, and Tailwind's `leading-*` utilities
+   live in @layer utilities — anything written inside @layer base would lose to
+   them and the lines would collide. Unlayered rules win, which is what we want
+   here: in Urdu, line spacing is not a per-element choice.
+   --------------------------------------------------------------------------- */
+
+[dir="rtl"] p,
+[dir="rtl"] li,
+[dir="rtl"] dd,
+[dir="rtl"] dt,
+[dir="rtl"] summary,
+[dir="rtl"] label,
+[dir="rtl"] address {
+  line-height: 2.25;
+}
+
+[dir="rtl"] h1,
+[dir="rtl"] h2,
+[dir="rtl"] h3,
+[dir="rtl"] h4 {
+  line-height: 2;
+  padding-block: 0.12em;
+}
+
+[dir="rtl"] .fluid-h1 {
+  font-size: clamp(1.625rem, 1.15rem + 2.3vw, 2.75rem);
+  line-height: 2.05;
+}
+
+[dir="rtl"] .fluid-h2 {
+  font-size: clamp(1.3125rem, 1.05rem + 1.2vw, 1.875rem);
+  line-height: 2;
+}
+
+[dir="rtl"] .fluid-h3 {
+  font-size: clamp(1rem, 0.92rem + 0.4vw, 1.1875rem);
+  line-height: 2;
+}
+
+/* Buttons and nav stay compact — they are single lines. */
+[dir="rtl"] button,
+[dir="rtl"] a {
+  line-height: inherit;
+}

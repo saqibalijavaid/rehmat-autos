@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Shop front — Bilal Ganj — placeholder">
+  <title>Shop front — Bilal Ganj — placeholder</title>
+  <defs>
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#e4e9ef" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="600" fill="#f5f7f9"/>
+  <rect width="800" height="600" fill="url(#hatch)"/>
+  <rect x="0.5" y="0.5" width="799" height="599" fill="none" stroke="#dde3ea" stroke-width="1"/>
+  <g transform="translate(300 174) scale(8.333333333333334)" fill="none" stroke="#94a5c0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M2.6 9.4 4.6 4h14.8l2 5.4"/><path d="M3.4 9.4h17.2V20H3.4z"/><path d="M8.6 20v-6.2h6.8V20"/><path d="M2.6 9.4h18.8"/>
+  </g>
+  <g font-family="Montserrat, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <text x="400" y="428" font-size="26" font-weight="600" fill="#1b2a4a" letter-spacing="0.5">Shop front — Bilal Ganj</text>
+    <text x="400" y="462" font-size="14" font-weight="600" fill="#b45309" letter-spacing="2.6">CLIENT PHOTO NEEDED</text>
+  </g>
+  <path d="M28 28 h34 M28 28 v34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
+  <path d="M772 572 h-34 M772 572 v-34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
+</svg>
