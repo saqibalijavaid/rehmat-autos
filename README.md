@@ -14,6 +14,12 @@ would use, not demo scaffolding to be thrown away.
 the page with an amber `TODO` badge rather than guessed at. See
 [TODOs](#todos-for-the-client).
 
+Because those unconfirmed facts are still on the page, the site is deliberately
+kept out of search until the client signs off. Three things enforce it and must
+be changed together: the `disallow` rule in `app/robots.ts`, the `robots` block
+in `app/layout.tsx`, and the `X-Robots-Tag` header in `vercel.json`. The URL
+still works when sent to someone directly.
+
 Pushes to `main` deploy to production automatically; pull requests get their
 own preview URL.
 

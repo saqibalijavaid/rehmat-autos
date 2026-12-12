@@ -65,7 +65,9 @@ export const metadata: Metadata = {
     description:
       "Genuine Japanese used engine and suspension parts in Bilal Ganj, Lahore. Engine swaps on-site.",
   },
-  robots: { index: true, follow: true },
+  // Closed while the demo is unreviewed. See the note in app/robots.ts:
+  // this, robots.ts and the vercel.json header all flip together.
+  robots: { index: false, follow: false },
   category: "automotive",
 };
 
