@@ -21,7 +21,7 @@ export const site = {
   } satisfies Localized,
 
   /** Demo deployment URL. Swap for rehmatautos.pk when the domain is live. */
-  url: "https://rehmat-autos.vercel.app",
+  url: "https://rehmatautos.vercel.app",
 
   address: {
     shop: "Shop #2, Hussain Center",

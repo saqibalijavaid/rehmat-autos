@@ -8,7 +8,7 @@ Built to be shown to the client. If they like it, it becomes the real site —
 so the structure, data layer and content model are the ones the full build
 would use, not demo scaffolding to be thrown away.
 
-**Live demo:** <https://rehmat-autos.vercel.app>
+**Live demo:** <https://rehmatautos.vercel.app>
 
 **Status:** demo awaiting client review. Every unconfirmed fact is marked on
 the page with an amber `TODO` badge rather than guessed at. See
