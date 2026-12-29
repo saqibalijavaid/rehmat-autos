@@ -6,7 +6,6 @@ export const metadata = { title: "Page not found" };
 export default function NotFound() {
   return (
     <div className="relative overflow-hidden bg-navy-700">
-      <div className="rule-grid absolute inset-0" aria-hidden="true" />
       <Container className="relative py-24 sm:py-32">
         <p className="eyebrow-light">404</p>
         <h1 className="fluid-h1 mt-4 max-w-xl text-white">

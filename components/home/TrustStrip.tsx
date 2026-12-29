@@ -17,32 +17,17 @@ export default function TrustStrip() {
   return (
     <div className="border-b border-line bg-surface-2">
       <Container className="py-5 sm:py-6">
-        <ul className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4 lg:gap-0">
           {items.map((item) => (
-            <li key={item} className="flex items-center gap-2.5 text-[0.82rem] leading-snug text-navy-600">
-              <Tick className="h-4 w-4 shrink-0 text-teal-500" />
-              <span className="font-medium">{item}</span>
+            <li
+              key={item}
+              className="text-[0.88rem] leading-snug font-semibold text-navy-700 lg:border-s lg:border-line lg:px-5 lg:first:border-s-0 lg:first:ps-0"
+            >
+              {item}
             </li>
           ))}
         </ul>
       </Container>
     </div>
-  );
-}
-
-function Tick({ className = "" }: { className?: string }) {
-  return (
-    <svg
-      viewBox="0 0 16 16"
-      className={className}
-      fill="none"
-      stroke="currentColor"
-      strokeWidth="1.7"
-      strokeLinecap="round"
-      strokeLinejoin="round"
-      aria-hidden="true"
-    >
-      <path d="M2.8 8.6 6 11.8l7.2-7.6" />
-    </svg>
   );
 }

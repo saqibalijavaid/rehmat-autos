@@ -21,10 +21,10 @@ export default function Reviews() {
         {[0, 1, 2].map((i) => (
           <div
             key={i}
-            className="hatch flex min-h-[11rem] flex-col border border-dashed border-line-strong p-5"
+            className="flex min-h-[11rem] flex-col border border-line bg-surface p-5"
           >
             <span
-              className="self-start border border-flag/40 bg-flag-bg px-2 py-1 font-display text-[0.6rem] font-bold tracking-[0.12em] text-flag uppercase"
+              className="self-start text-[0.78rem] font-semibold text-navy-400"
             >
               {t.home.reviews.placeholderLabel}
             </span>

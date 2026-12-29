@@ -19,13 +19,8 @@ export default function HowItWorks() {
       <ol className="mt-9 grid gap-px border border-line bg-line lg:grid-cols-3">
         {steps.map((s) => (
           <li key={s.n} className="bg-surface p-6 sm:p-7">
-            <span
-              className="latin block font-display text-[2rem] leading-none font-bold text-teal-500/35"
-            >
-              {String(s.n).padStart(2, "0")}
-            </span>
-            <h3 className="fluid-h3 mt-4">
-              {s.title}
+            <h3 className="fluid-h3">
+              <span className="latin text-teal-700">{s.n}.</span> {s.title}
             </h3>
             <p className="mt-2.5 text-[0.88rem] leading-relaxed text-navy-500">{s.body}</p>
           </li>

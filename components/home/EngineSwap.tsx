@@ -118,13 +118,8 @@ export default function EngineSwap() {
       <ol className="mt-4 grid gap-px bg-white/12 sm:grid-cols-2 lg:grid-cols-4">
         {swapProcess.map((step) => (
           <li key={step.step} className="bg-navy-700 p-5">
-            <span
-              className="latin block font-display text-[1.75rem] leading-none font-bold text-teal-400/70"
-            >
-              {String(step.step).padStart(2, "0")}
-            </span>
-            <h4 className="mt-3 text-[0.92rem] font-semibold text-white">
-              {L(step.title)}
+            <h4 className="text-[0.95rem] font-semibold text-white">
+              <span className="latin text-teal-300">{step.step}.</span> {L(step.title)}
             </h4>
             <p className="mt-2 text-[0.84rem] leading-relaxed text-navy-200">{L(step.body)}</p>
           </li>

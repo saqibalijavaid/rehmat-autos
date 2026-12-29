@@ -209,6 +209,13 @@ feature costs nothing in SEO.
   - WhatsApp buttons keep `#25D366` exactly — instant recognition is the whole
     point — but the label and icon are navy, because white on that green is
     1.98:1.
+- **Type:** Archivo for headings (a plain grotesque with the weight of shop
+  signage) and Public Sans for body text. Section labels are sentence case,
+  not spaced-out capitals.
+- **Deliberately plain** (Dec 2026 restyle, to stop it reading as a
+  template): no background grid, no decorative rules under headings, no big
+  "01 / 02" step numbers, no tick-mark badges, no hatch patterns and no
+  fade-in on scroll.
 - **No stock imagery, no manufacturer logos**, no emoji, no gradient blobs.
   Icons are hand-authored SVG; textures are drawn in CSS.
 - **Urdu** renders RTL in Noto Nastaliq Urdu, with its own line-height and type
@@ -251,7 +258,7 @@ thousands of pixels down.
 First load of the home page, gzipped: **~236 KB** (209 KB JS, 9 KB CSS, 18 KB
 HTML). Most of that is the React runtime, which is the cost of the Next.js
 stack the client asked for. The Urdu font is not preloaded, so English
-visitors never download Nastaliq; only Inter and Montserrat are preloaded.
+visitors never download Nastaliq; only Public Sans and Archivo are preloaded.
 
 ---
 

@@ -1,32 +1,25 @@
 "use client";
 
 import { useLang } from "../LangProvider";
-import { DiamondMark } from "../Logo";
 import { ButtonAnchor, Container, WhatsAppIcon } from "../ui";
 import { site } from "@/data/site";
 import { generalEnquiry } from "@/lib/whatsapp";
 
 /**
  * Navy, typographic, and photo-free on purpose — a stock engine bay that
- * obviously is not their shop would undercut the whole pitch. The texture is a
- * 44px hairline grid drawn in CSS.
+ * obviously is not their shop would undercut the whole pitch. Plain navy, no
+ * texture: the type and the spec table carry it.
  */
 export default function Hero() {
   const { t, lang } = useLang();
 
   return (
     <section className="relative overflow-hidden bg-navy-700">
-      <div className="rule-grid absolute inset-0" aria-hidden="true" />
-      {/* Single teal hairline, bottom edge — the only flourish. */}
-      <div className="absolute inset-x-0 bottom-0 h-px bg-teal-500/40" aria-hidden="true" />
 
       <Container className="relative py-14 sm:py-20 lg:py-24">
         <div className="grid items-start gap-10 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
           <div>
-            <p className="flex items-center gap-2.5">
-              <DiamondMark className="h-3.5 w-3.5 text-teal-400" />
-              <span className="eyebrow-light">{t.home.hero.eyebrow}</span>
-            </p>
+            <p className="eyebrow-light">{t.home.hero.eyebrow}</p>
 
             <h1 className="fluid-h1 mt-5 text-white">
               {t.home.hero.title}
