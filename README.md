@@ -10,9 +10,13 @@ would use, not demo scaffolding to be thrown away.
 
 **Live demo:** <https://rehmatautos.vercel.app>
 
-**Status:** demo awaiting client review. Every unconfirmed fact is marked on
-the page with an amber `TODO` badge rather than guessed at. See
-[TODOs](#todos-for-the-client).
+**Status:** proposal awaiting the owner's review. Every unconfirmed fact reads
+*"Details coming soon"* on the page rather than being guessed at, and the
+phone numbers, WhatsApp number and social links are placeholders until the
+owner approves the site. See [TODOs](#todos-for-the-client) and
+[Going live](#going-live).
+
+Designed and developed by [Maltoki Dev](https://maltoki.dev).
 
 Because those unconfirmed facts are still on the page, the site is deliberately
 kept out of search until the client signs off. Three things enforce it and must
@@ -142,6 +146,11 @@ price appears in the HTML.
 
 ### WhatsApp links
 
+While the site is a proposal, `site.whatsappNumber` is empty, so every
+WhatsApp, call and social button points at `#` and
+`components/PlaceholderLinks.tsx` makes the tap do nothing. The buttons look
+and sit exactly where the real ones will.
+
 Every form and CTA composes a `wa.me` link in the browser. There is no backend,
 no database and no mail provider — the demo is fully functional the moment it
 loads, which is the strongest thing to show on a call.
@@ -248,8 +257,8 @@ visitors never download Nastaliq; only Inter and Montserrat are preloaded.
 
 ## TODOs for the client
 
-These are the open questions. Each one appears on the site as a visible amber
-`TODO` badge rather than a guess.
+These are the open questions. Each one appears on the site as *"Details coming
+soon"* rather than a guess (`components/Todo.tsx`).
 
 ### Facts to confirm
 
@@ -304,6 +313,19 @@ These are the open questions. Each one appears on the site as a visible amber
 - No *"official"* or *"authorised dealer"* language anywhere — the footer
   carries an explicit independent-dealer disclaimer.
 - No unverifiable superlatives.
+
+---
+
+## Going live
+
+When the owner approves, three changes switch the proposal into the real site:
+
+1. **Contact details** in `data/site.ts`: `contacts[].display` and `tel`,
+   `whatsappNumber`, `whatsappCatalogue` and `socials[].href`. Every call,
+   WhatsApp and social button comes alive at once.
+2. **Search.** Remove the `disallow` rule in `app/robots.ts`, the `robots`
+   block in `app/layout.tsx` and the `X-Robots-Tag` header in `vercel.json`.
+3. **Domain.** Set `url` in `data/site.ts` to the real domain.
 
 ---
 

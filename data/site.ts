@@ -44,41 +44,47 @@ export const site = {
       id: "faizan",
       name: "Faizan Kamal",
       role: { en: "Parts & orders", ur: "پارٹس اور آرڈر" } satisfies Localized,
-      display: "0324-0478300",
-      tel: "+923240478300",
-      whatsapp: "923240478300",
+      display: "03XX-XXXXXXX",
+      tel: "",
+      whatsapp: undefined,
       primary: true,
     },
     {
       id: "usman",
       name: "Usman Butt",
       role: { en: "Workshop", ur: "ورکشاپ" } satisfies Localized,
-      display: "0322-4672565",
-      tel: "+923224672565",
+      display: "03XX-XXXXXXX",
+      tel: "",
       whatsapp: undefined,
       primary: false,
     },
   ],
 
-  /** All wa.me links are built from this number. */
-  whatsappNumber: "923240478300",
-  whatsappCatalogue: "https://wa.me/c/923240478300",
+  /**
+   * All wa.me links are built from this number. Empty while the site is a
+   * pitch: the owner's real contact details are not published until they
+   * approve it, and every enquiry button stays a placeholder (href "#",
+   * swallowed by PlaceholderLinks). Set the real number here to switch every
+   * button on at once.
+   */
+  whatsappNumber: "",
+  whatsappCatalogue: "#",
 
   /**
    * TODO (client): two addresses exist — faizanch7582@gmail.com and
    * businessfaizan397@gmail.com. Confirm which one is public before launch.
    */
-  email: tbd("Which email address should be public? (faizanch7582@gmail.com or businessfaizan397@gmail.com)"),
+  email: tbd("Which email address should be public? (see the two options above)"),
 
   socials: [
     {
       id: "facebook",
       label: "Facebook",
       /** Page is named "RA Genuine Auto Parts Platform". */
-      href: "https://www.facebook.com/FaizanKamal11/",
+      href: "#",
     },
-    { id: "tiktok", label: "TikTok", href: "https://www.tiktok.com/@rehmat.autos.bila" },
-    { id: "whatsapp", label: "WhatsApp Catalogue", href: "https://wa.me/c/923240478300" },
+    { id: "tiktok", label: "TikTok", href: "#" },
+    { id: "whatsapp", label: "WhatsApp Catalogue", href: "#" },
   ],
 
   hours: {

@@ -3,7 +3,7 @@ import WorkshopPageBody from "@/components/pages/WorkshopPageBody";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Workshop — Engine Swaps, Mechanical & Electrical, Lahore",
+  title: "Workshop: Engine Swaps, Mechanical & Electrical, Lahore",
   description:
     "On-site mechanic and electrician in Bilal Ganj, Lahore. Engine assembly swaps in two packages, at our workshop or yours. Suspension and electrical work. Book on WhatsApp.",
   path: "/workshop",

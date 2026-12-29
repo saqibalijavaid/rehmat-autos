@@ -52,11 +52,12 @@ export default function WorkshopForm() {
         phone: values.phone.trim(),
         car: values.car.trim(),
         service: serviceLabels[values.service] ?? values.service,
-        problem: values.problem.trim() || "—",
-        date: values.date || "—",
+        problem: values.problem.trim() || "-",
+        date: values.date || "-",
       },
       lang,
     );
+    if (href === "#") return;
     window.open(href, "_blank", "noopener,noreferrer");
   }
 

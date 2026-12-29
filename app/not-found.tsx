@@ -13,7 +13,7 @@ export default function NotFound() {
           That page is not here
         </h1>
         <p className="mt-5 max-w-md text-[0.95rem] leading-relaxed text-navy-200">
-          The part you are after may still be in stock — the catalogue on this site is a sample.
+          The part you are after may still be in stock, the catalogue on this site is a sample.
           Ask on WhatsApp and we will check.
         </p>
         <div className="mt-8 flex flex-wrap gap-3">

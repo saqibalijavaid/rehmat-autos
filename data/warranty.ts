@@ -15,8 +15,8 @@ export const warranties: {
     id: "non-repair",
     title: { en: "Non-Repair Guarantee", ur: "بغیر مرمت کی گارنٹی" },
     body: {
-      en: "Parts are sold as they came out of the donor car — unopened and never repaired before sale.",
-      ur: "پارٹس اسی حالت میں فروخت ہوتے ہیں جس میں گاڑی سے نکلے — نہ کھولے گئے، نہ فروخت سے پہلے مرمت کیے گئے۔",
+      en: "Parts are sold as they came out of the donor car, unopened and never repaired before sale.",
+      ur: "پارٹس اسی حالت میں فروخت ہوتے ہیں جس میں گاڑی سے نکلے، نہ کھولے گئے، نہ فروخت سے پہلے مرمت کیے گئے۔",
     },
     /** TODO (client): confirm the exact wording and scope of this guarantee. */
     needsClient: true,
@@ -31,7 +31,7 @@ export const warranties: {
   },
   {
     id: "electrical-check",
-    title: { en: "1-Day Check Warranty — Electrical", ur: "1 دن چیک وارنٹی — الیکٹریکل" },
+    title: { en: "1-Day Check Warranty: Electrical", ur: "1 دن چیک وارنٹی، الیکٹریکل" },
     body: {
       en: "Electrical parts carry a one-day check warranty, so you can have them tested straight away.",
       ur: "الیکٹریکل پارٹس پر ایک دن کی چیک وارنٹی ہے، تاکہ آپ فوراً ٹیسٹ کروا سکیں۔",

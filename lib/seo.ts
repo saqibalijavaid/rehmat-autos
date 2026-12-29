@@ -65,7 +65,7 @@ const geo = {
   longitude: site.geo.lng,
 };
 
-const sameAs = site.socials.map((s) => s.href);
+const sameAs = site.socials.map((s) => s.href).filter((h) => h.startsWith("http"));
 
 /**
  * AutoPartsStore + AutoRepair, both LocalBusiness subtypes, as a @graph so the
@@ -84,9 +84,9 @@ export function localBusinessJsonLd() {
         name: site.name,
         alternateName: [site.secondaryName, site.googleListingName],
         description:
-          "Genuine Japanese used auto parts — engines and engine assemblies, suspension, mechanical and electrical parts for Honda, Toyota, Suzuki, Daihatsu and Nissan, 660cc to 1800cc, 2005 to 2025.",
+          "Genuine Japanese used auto parts, engines and engine assemblies, suspension, mechanical and electrical parts for Honda, Toyota, Suzuki, Daihatsu and Nissan, 660cc to 1800cc, 2005 to 2025.",
         url: site.url,
-        telephone: primaryContact.tel,
+        ...(primaryContact.tel ? { telephone: primaryContact.tel } : {}),
         address: postalAddress,
         geo,
         sameAs,
@@ -124,11 +124,11 @@ export function localBusinessJsonLd() {
       {
         "@type": "AutoRepair",
         "@id": `${site.url}/#workshop`,
-        name: `${site.name} — Workshop`,
+        name: `${site.name}: Workshop`,
         description:
           "On-site mechanic and electrician. Engine assembly swaps, suspension work and electrical repairs in Bilal Ganj, Lahore.",
         url: `${site.url}/workshop`,
-        telephone: primaryContact.tel,
+        ...(primaryContact.tel ? { telephone: primaryContact.tel } : {}),
         address: postalAddress,
         geo,
         sameAs,

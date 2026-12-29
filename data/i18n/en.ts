@@ -62,13 +62,13 @@ const en = {
       subtitle: "Honda · Toyota · Suzuki · Daihatsu · 660cc–1800cc · 2005–2025",
       findPart: "Find my part",
       whatsapp: "WhatsApp us",
-      note: "Send your car's make, model and year — we reply with photos and a price.",
+      note: "Send your car's make, model and year, we reply with photos and a price.",
       spec: {
         makes: "Makes",
         engineRange: "Engine range",
         modelYears: "Model years",
         condition: "Condition",
-        conditionValue: "Genuine Japanese — used",
+        conditionValue: "Genuine Japanese, used",
         workshop: "Workshop",
         workshopValue: "Mechanic + electrician on-site",
       },
@@ -111,8 +111,8 @@ const en = {
     swap: {
       eyebrow: "Engine swap service",
       title: "Engine swaps, done two ways",
-      body: "Our own mechanic fits the engine — at our workshop, or at yours anywhere in Lahore with the fare fixed in advance.",
-      urduLine: "انجن تبدیلی کا کام ہمارا اپنا مکینک کرتا ہے۔ گاڑی ہماری ورکشاپ لے آئیں، یا لاہور میں کہیں بھی آپ کی ورکشاپ پر مکینک بھیج دیتے ہیں — کرایہ پہلے ہی طے ہو جاتا ہے۔",
+      body: "Our own mechanic fits the engine, at our workshop, or at yours anywhere in Lahore with the fare fixed in advance.",
+      urduLine: "انجن تبدیلی کا کام ہمارا اپنا مکینک کرتا ہے۔ گاڑی ہماری ورکشاپ لے آئیں، یا لاہور میں کہیں بھی آپ کی ورکشاپ پر مکینک بھیج دیتے ہیں، کرایہ پہلے ہی طے ہو جاتا ہے۔",
       includes: "Included",
       notIncluded: "Not included",
       recommended: "Most taken",
@@ -129,7 +129,7 @@ const en = {
       step2Title: "Photos and a price",
       step2Body: "We send photos or a video of the actual part in stock, then the price.",
       step3Title: "Delivery or fitting",
-      step3Body: "Doorstep delivery in Lahore, cargo elsewhere — or bring the car in and we fit it.",
+      step3Body: "Doorstep delivery in Lahore, cargo elsewhere, or bring the car in and we fit it.",
     },
     warranty: {
       eyebrow: "Guarantees",
@@ -141,12 +141,12 @@ const en = {
       title: "What customers say",
       placeholderLabel: "Placeholder",
       placeholderBody:
-        "Customer review — to be replaced with real Google reviews once the Google Business Profile is connected.",
+        "Customer review, to be replaced with real Google reviews once the Google Business Profile is connected.",
       note: "We have not written any reviews for you. These three slots fill with your real Google reviews, pulled live, as part of the full build.",
     },
     location: {
       eyebrow: "Find us",
-      title: "Shop #2, Hussain Center — Bilal Ganj",
+      title: "Shop #2, Hussain Center: Bilal Ganj",
       body: "Haji Kaka Plaza, Shah Jahan Road. Message before you come so the part is out and ready.",
       plusCode: "Plus code",
       mapTitle: "Map showing the shop location in Bilal Ganj, Lahore",
@@ -160,7 +160,7 @@ const en = {
   parts: {
     title: "Parts catalogue",
     intro:
-      "Genuine Japanese used parts for Honda, Toyota, Suzuki, Daihatsu and Nissan. Every item is quoted on WhatsApp — send your car details and we confirm fitment before anything ships.",
+      "Genuine Japanese used parts for Honda, Toyota, Suzuki, Daihatsu and Nissan. Every item is quoted on WhatsApp, send your car details and we confirm fitment before anything ships.",
     searchLabel: "Search parts",
     searchPlaceholder: "Engine, strut, coil, sensor…",
     makeLabel: "Make",
@@ -172,7 +172,7 @@ const en = {
     clear: "Clear filters",
     noResultsTitle: "Nothing matches that",
     noResultsBody:
-      "The catalogue here is a sample. If you cannot see your part, ask on WhatsApp — most of the stock is not listed yet.",
+      "The catalogue here is a sample. If you cannot see your part, ask on WhatsApp, most of the stock is not listed yet.",
     noResultsCta: "Ask on WhatsApp",
     demoNote:
       "This is a 12-item sample of the stock. The full build lists everything, with real photos and live availability.",
@@ -185,7 +185,7 @@ const en = {
     makesLabel: "Makes",
     priceLabel: "Price",
     compatibility: "Compatibility",
-    compatibilityNote: "Confirm the exact fitment with us before ordering — send your chassis number if you have it.",
+    compatibilityNote: "Confirm the exact fitment with us before ordering, send your chassis number if you have it.",
     warrantyTitle: "Your cover on this part",
     deliveryTitle: "Delivery",
     relatedTitle: "Also in this category",
@@ -210,11 +210,11 @@ const en = {
         "Complete assembly swaps in two packages, at our workshop or at yours anywhere in Lahore.",
       suspensionTitle: "Suspension",
       suspensionBody:
-        "Struts, shocks, coils, knuckles and brake assemblies — supplied and fitted.",
+        "Struts, shocks, coils, knuckles and brake assemblies, supplied and fitted.",
     },
     bookTitle: "Book the workshop",
     bookBody:
-      "Fill this in and it opens WhatsApp with the details already written. Nothing is sent to a server — the message goes straight to Faizan.",
+      "Fill this in and it opens WhatsApp with the details already written. Nothing is sent to a server, the message goes straight to Faizan.",
     form: {
       name: "Your name",
       namePlaceholder: "Name",
@@ -224,7 +224,7 @@ const en = {
       carPlaceholder: "e.g. Daihatsu Mira 2014",
       service: "What do you need?",
       problem: "What is the problem?",
-      problemPlaceholder: "Describe it in a line or two — Urdu is fine",
+      problemPlaceholder: "Describe it in a line or two: Urdu is fine",
       date: "Preferred date",
       submit: "Send on WhatsApp",
       errors: {
@@ -232,13 +232,13 @@ const en = {
         phone: "Please add a phone number",
         car: "Please add the car",
       },
-      noBackend: "No account needed. This opens WhatsApp — you send the message yourself.",
+      noBackend: "No account needed. This opens WhatsApp, you send the message yourself.",
       serviceOptions: {
         swap: "Engine swap",
         mechanical: "Mechanical work",
         electrical: "Electrical fault",
         suspension: "Suspension work",
-        diagnosis: "Not sure — needs a look",
+        diagnosis: "Not sure, needs a look",
       },
     },
   },
@@ -248,7 +248,7 @@ const en = {
     lead: "A parts shop and workshop in Bilal Ganj, Lahore, dealing in genuine Japanese used parts.",
     storyTitle: "What we do",
     story1:
-      "We deal in genuine Japanese used parts — engines and engine assemblies, suspension, and the mechanical and electrical parts that go with them. Honda, Toyota, Suzuki, Daihatsu 660cc and Nissan 660cc, from 660cc up to 1800cc, model years 2005 to 2025.",
+      "We deal in genuine Japanese used parts, engines and engine assemblies, suspension, and the mechanical and electrical parts that go with them. Honda, Toyota, Suzuki, Daihatsu 660cc and Nissan 660cc, from 660cc up to 1800cc, model years 2005 to 2025.",
     story2:
       "Parts are sold as they came out of the donor car: unopened, never repaired before sale. That is the Non-Repair Guarantee, and it is the reason customers who have been burned by rebuilt units come to us.",
     story3:
@@ -278,7 +278,8 @@ const en = {
     blurb:
       "Genuine Japanese used parts and an on-site workshop in Bilal Ganj, Lahore. 660cc to 1800cc, 2005 to 2025.",
     rights: "All rights reserved.",
-    demoNotice: "Demo website — built for review, not yet live.",
+    demoNotice: "Demo website, built for review, not yet live.",
+    builtBy: "Designed and developed by",
     disclaimer:
       "Independent parts dealer. Not an authorised dealer or agent of any vehicle manufacturer. Make and model names are used to describe fitment only.",
   },
@@ -291,6 +292,7 @@ const en = {
   todo: {
     badge: "TODO",
     aria: "Needs confirming with the client",
+    comingSoon: "Details coming soon",
   },
 } as const;
 

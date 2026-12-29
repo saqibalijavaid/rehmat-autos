@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import JsonLd from "@/components/JsonLd";
 import { LangProvider } from "@/components/LangProvider";
+import PlaceholderLinks from "@/components/PlaceholderLinks";
 import { site } from "@/data/site";
 import { localBusinessJsonLd, targetKeywords } from "@/lib/seo";
 
@@ -41,7 +42,7 @@ const nastaliq = Noto_Nastaliq_Urdu({
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
   title: {
-    default: "Rehmat Autos — Genuine Japanese Auto Parts, Bilal Ganj, Lahore",
+    default: "Rehmat Autos: Genuine Japanese Auto Parts, Bilal Ganj, Lahore",
     template: "%s | Rehmat Autos",
   },
   description:
@@ -55,13 +56,13 @@ export const metadata: Metadata = {
     siteName: site.name,
     locale: "en_PK",
     url: site.url,
-    title: "Rehmat Autos — Genuine Japanese Auto Parts, Bilal Ganj, Lahore",
+    title: "Rehmat Autos: Genuine Japanese Auto Parts, Bilal Ganj, Lahore",
     description:
       "Genuine Japanese used engine and suspension parts. Honda, Toyota, Suzuki, Daihatsu, Nissan. 660cc–1800cc. Engine swaps on-site in Lahore.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rehmat Autos — Genuine Japanese Auto Parts, Lahore",
+    title: "Rehmat Autos: Genuine Japanese Auto Parts, Lahore",
     description:
       "Genuine Japanese used engine and suspension parts in Bilal Ganj, Lahore. Engine swaps on-site.",
   },
@@ -93,6 +94,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           </main>
           <Footer />
           <FloatingWhatsApp />
+          <PlaceholderLinks />
         </LangProvider>
       </body>
     </html>

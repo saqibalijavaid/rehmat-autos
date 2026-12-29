@@ -7,7 +7,7 @@ import { ImageResponse } from "next/og";
 /** Needed so `output: "export"` can write the PNG at build time. */
 export const dynamic = "force-static";
 
-export const alt = "Rehmat Autos — Genuine Japanese Engine & Suspension Parts, Bilal Ganj, Lahore";
+export const alt = "Rehmat Autos: Genuine Japanese Engine & Suspension Parts, Bilal Ganj, Lahore";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 

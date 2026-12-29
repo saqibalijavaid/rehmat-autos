@@ -3,35 +3,21 @@
 import { useLang } from "./LangProvider";
 
 /**
- * Visible placeholder for anything the client has not confirmed.
- *
- * It is deliberately loud. In a demo these read as "this is where your real
- * data goes", and they make it impossible to ship an invented value by
- * accident — nothing on this site is a guess dressed up as a fact.
+ * Marks anything the client has not confirmed. On the pitch it reads as a
+ * quiet "Details coming soon" rather than a developer badge, so the page
+ * looks finished; the question for the client stays in the code (children)
+ * and the README, never invented on the page.
  */
 export default function Todo({
-  children,
-  label,
   className = "",
 }: {
-  /** The question for the client, or our best guess shown as unconfirmed. */
-  children: React.ReactNode;
+  /** The question for the client. Kept for the README, not rendered. */
+  children?: React.ReactNode;
   label?: string;
   className?: string;
 }) {
   const { t } = useLang();
   return (
-    <span
-      className={`inline-flex flex-wrap items-center gap-1.5 rounded-xs border border-dashed border-flag/45 bg-flag-bg px-2 py-1 text-[0.8rem] text-flag ${className}`}
-      title={t.common.toConfirm}
-    >
-      <span
-        className="font-display text-[0.6rem] font-bold tracking-[0.12em] uppercase"
-        aria-label={t.todo.aria}
-      >
-        {label ?? t.todo.badge}
-      </span>
-      <span>{children}</span>
-    </span>
+    <span className={`text-[0.8rem] italic opacity-80 ${className}`}>{t.todo.comingSoon}</span>
   );
 }
