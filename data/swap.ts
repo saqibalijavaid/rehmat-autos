@@ -8,7 +8,7 @@ import type { Localized, SwapPackage } from "./types";
 export const swapPackages: SwapPackage[] = [
   {
     id: "complete",
-    name: { en: "Package 1 — Complete", ur: "پیکیج 1 — مکمل" },
+    name: { en: "Package 1: Complete", ur: "پیکیج 1، مکمل" },
     tagline: {
       en: "Everything the swap needs, done in one visit.",
       ur: "انجن سویپ کا سارا کام، ایک ہی بار میں۔",
@@ -26,7 +26,7 @@ export const swapPackages: SwapPackage[] = [
   },
   {
     id: "basic",
-    name: { en: "Package 2 — Basic", ur: "پیکیج 2 — بنیادی" },
+    name: { en: "Package 2: Basic", ur: "پیکیج 2، بنیادی" },
     tagline: {
       en: "Assembly and fitting only. You arrange the rest.",
       ur: "صرف اسمبلی اور فٹنگ۔ باقی سامان آپ کا۔",
@@ -55,8 +55,8 @@ export const swapOptions: { id: string; title: Localized; body: Localized }[] = 
     id: "your-workshop",
     title: { en: "At your workshop", ur: "آپ کی ورکشاپ میں" },
     body: {
-      en: "We send a mechanic to your own workshop anywhere in Lahore. The fare is fixed before he leaves — no surprises on the day.",
-      ur: "ہم لاہور میں کہیں بھی آپ کی ورکشاپ پر اپنا مکینک بھیج دیتے ہیں۔ کرایہ پہلے ہی طے ہو جاتا ہے — بعد میں کوئی اضافی بات نہیں۔",
+      en: "We send a mechanic to your own workshop anywhere in Lahore. The fare is fixed before he leaves, no surprises on the day.",
+      ur: "ہم لاہور میں کہیں بھی آپ کی ورکشاپ پر اپنا مکینک بھیج دیتے ہیں۔ کرایہ پہلے ہی طے ہو جاتا ہے، بعد میں کوئی اضافی بات نہیں۔",
     },
   },
 ];
@@ -83,16 +83,16 @@ export const swapProcess: { step: number; title: Localized; body: Localized }[] 
     step: 3,
     title: { en: "Anything else found", ur: "اگر کوئی اور کام نکلے" },
     body: {
-      en: "Other faults sometimes surface during the job, most often electrical. Those are quoted and charged separately — we tell you before we touch them.",
-      ur: "کام کے دوران بعض اوقات دوسرے مسائل سامنے آتے ہیں، زیادہ تر الیکٹریکل۔ ان کا خرچ الگ ہوتا ہے — ہاتھ لگانے سے پہلے آپ کو بتا دیا جاتا ہے۔",
+      en: "Other faults sometimes surface during the job, most often electrical. Those are quoted and charged separately, we tell you before we touch them.",
+      ur: "کام کے دوران بعض اوقات دوسرے مسائل سامنے آتے ہیں، زیادہ تر الیکٹریکل۔ ان کا خرچ الگ ہوتا ہے، ہاتھ لگانے سے پہلے آپ کو بتا دیا جاتا ہے۔",
     },
   },
   {
     step: 4,
     title: { en: "Under guarantee", ur: "گارنٹی کے ساتھ" },
     body: {
-      en: "The work and the parts are both covered — 7-day road test on the engine, 1-day check on electrical parts.",
-      ur: "کام اور پارٹس دونوں گارنٹی میں ہیں — انجن پر 7 دن روڈ ٹیسٹ، الیکٹریکل پارٹس پر 1 دن چیک۔",
+      en: "The work and the parts are both covered, 7-day road test on the engine, 1-day check on electrical parts.",
+      ur: "کام اور پارٹس دونوں گارنٹی میں ہیں، انجن پر 7 دن روڈ ٹیسٹ، الیکٹریکل پارٹس پر 1 دن چیک۔",
     },
   },
 ];

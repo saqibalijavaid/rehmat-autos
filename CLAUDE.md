@@ -35,8 +35,15 @@ carries an explicit independent-dealer disclaimer. Never add "official" or
 placeholders. Real Google reviews are a Phase 2 integration. Do not write a
 testimonial, not even an obviously fake one.
 
-**Unknowns get a `<Todo>` badge**, not a guess. Amber, dashed, visible. In a
-demo these read as "this is where your data goes".
+**Unknowns get a `<Todo>`**, not a guess. On the pitch it renders as a quiet
+"Details coming soon"; the question for the client stays in the code and the
+README TODO list.
+
+**Contact details are placeholders until the owner approves** (Dec 2026,
+owner of Maltoki's decision). Phones show `03XX-XXXXXXX`, `whatsappNumber` is
+empty and socials are `#`; every such button is swallowed by
+`components/PlaceholderLinks.tsx`. Do not put the real numbers back without
+being told. The footer carries the Maltoki Dev credit.
 
 ## Where things live
 

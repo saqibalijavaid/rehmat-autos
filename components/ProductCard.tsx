@@ -58,7 +58,7 @@ export default function ProductCard({ product }: { product: Product }) {
               href={productEnquiry(L(product.name), lang)}
               target="_blank"
               rel="noopener noreferrer"
-              aria-label={`${t.product.enquireShort} — ${L(product.name)}`}
+              aria-label={`${t.product.enquireShort}, ${L(product.name)}`}
               className="inline-flex h-10 w-10 items-center justify-center rounded-xs border border-wa bg-wa text-navy-900 transition-colors duration-150 hover:border-wa-dark hover:bg-wa-dark"
             >
               <WhatsAppIcon className="h-[1.05rem] w-[1.05rem]" />

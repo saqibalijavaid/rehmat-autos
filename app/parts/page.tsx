@@ -3,9 +3,9 @@ import PartsPageBody from "@/components/pages/PartsPageBody";
 import { breadcrumbJsonLd, pageMetadata } from "@/lib/seo";
 
 export const metadata = pageMetadata({
-  title: "Parts Catalogue — Japanese Used Engine, Suspension & Electrical Parts",
+  title: "Parts Catalogue: Japanese Used Engine, Suspension & Electrical Parts",
   description:
-    "Browse genuine Japanese used parts for Honda, Toyota, Suzuki, Daihatsu and Nissan — engine assemblies, suspension, ignition, sensors, steering and more. Bilal Ganj, Lahore. Prices on WhatsApp.",
+    "Browse genuine Japanese used parts for Honda, Toyota, Suzuki, Daihatsu and Nissan, engine assemblies, suspension, ignition, sensors, steering and more. Bilal Ganj, Lahore. Prices on WhatsApp.",
   path: "/parts",
   keywords: [
     "used Japanese auto parts Lahore",

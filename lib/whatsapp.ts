@@ -8,6 +8,7 @@ const SUFFIX = "(via website)";
  * which enquiries the site produced — the one metric that sells a rebuild.
  */
 export function buildWhatsAppLink(message: string, number: string = site.whatsappNumber): string {
+  if (!number) return "#";
   const body = message.trim();
   const text = body.endsWith(SUFFIX) ? body : `${body} ${SUFFIX}`;
   return `https://wa.me/${number}?text=${encodeURIComponent(text)}`;
@@ -82,5 +83,5 @@ export function swapEnquiry(packageName: string, lang: "en" | "ur" = "en"): stri
 }
 
 export function telLink(tel: string): string {
-  return `tel:${tel}`;
+  return tel ? `tel:${tel}` : "#";
 }

@@ -15,7 +15,7 @@ export const faqs: FaqItem[] = [
     },
     answer: {
       en: "Everything we sell came off a Japanese car. It is the part the manufacturer fitted, used but never repaired or rebuilt. Local and aftermarket copies are new but made to a lower spec, and on suspension and engine electricals that difference shows up quickly.",
-      ur: "ہم جو کچھ بیچتے ہیں وہ جاپانی گاڑی سے نکلا ہوا ہے — وہی پارٹ جو کمپنی نے خود لگایا تھا، استعمال شدہ مگر نہ مرمت شدہ نہ ری بلٹ۔ لوکل پارٹس نئے ہوتے ہیں مگر کوالٹی کم ہوتی ہے، اور سسپنشن اور انجن الیکٹریکل میں یہ فرق جلد سامنے آ جاتا ہے۔",
+      ur: "ہم جو کچھ بیچتے ہیں وہ جاپانی گاڑی سے نکلا ہوا ہے، وہی پارٹ جو کمپنی نے خود لگایا تھا، استعمال شدہ مگر نہ مرمت شدہ نہ ری بلٹ۔ لوکل پارٹس نئے ہوتے ہیں مگر کوالٹی کم ہوتی ہے، اور سسپنشن اور انجن الیکٹریکل میں یہ فرق جلد سامنے آ جاتا ہے۔",
     },
   },
   {
@@ -36,8 +36,8 @@ export const faqs: FaqItem[] = [
       ur: "کیا میں کیش آن ڈیلیوری کر سکتا ہوں؟",
     },
     answer: {
-      en: "Inside Lahore, yes — we deliver to your door and you pay the rider. Outside Lahore the part goes by cargo, so the arrangement is different; ask us on WhatsApp.",
-      ur: "لاہور کے اندر جی ہاں — ہم آپ کے گھر ڈیلیور کرتے ہیں اور آپ رائیڈر کو ادائیگی کرتے ہیں۔ لاہور سے باہر پارٹ کارگو سے جاتا ہے، اس کا طریقہ مختلف ہے؛ واٹس ایپ پر پوچھ لیں۔",
+      en: "Inside Lahore, yes, we deliver to your door and you pay the rider. Outside Lahore the part goes by cargo, so the arrangement is different; ask us on WhatsApp.",
+      ur: "لاہور کے اندر جی ہاں، ہم آپ کے گھر ڈیلیور کرتے ہیں اور آپ رائیڈر کو ادائیگی کرتے ہیں۔ لاہور سے باہر پارٹ کارگو سے جاتا ہے، اس کا طریقہ مختلف ہے؛ واٹس ایپ پر پوچھ لیں۔",
     },
   },
   {
@@ -47,8 +47,8 @@ export const faqs: FaqItem[] = [
       ur: "کیا آپ دوسرے شہروں میں پارٹس بھیجتے ہیں؟",
     },
     answer: {
-      en: "Yes, by cargo. Doorstep delivery and cash on delivery are Lahore only — everywhere else goes through a cargo service.",
-      ur: "جی ہاں، کارگو کے ذریعے۔ گھر پر ڈیلیوری اور کیش آن ڈیلیوری صرف لاہور میں ہے — باقی ہر جگہ کارگو سروس سے جاتا ہے۔",
+      en: "Yes, by cargo. Doorstep delivery and cash on delivery are Lahore only, everywhere else goes through a cargo service.",
+      ur: "جی ہاں، کارگو کے ذریعے۔ گھر پر ڈیلیوری اور کیش آن ڈیلیوری صرف لاہور میں ہے، باقی ہر جگہ کارگو سروس سے جاتا ہے۔",
     },
   },
   {
@@ -58,8 +58,8 @@ export const faqs: FaqItem[] = [
       ur: "انجن سویپ میں کتنا وقت لگتا ہے؟",
     },
     answer: {
-      en: "Book your slot one day before you bring the car and fix the package at the same time. We will give you the timing for your specific car when we quote it — it depends on the engine and on what we find once the work starts.",
-      ur: "گاڑی لانے سے ایک دن پہلے وقت لیں اور پیکیج بھی اسی وقت طے کر لیں۔ آپ کی گاڑی کا وقت ہم قیمت بتاتے وقت بتا دیں گے — یہ انجن پر اور کام شروع ہونے پر سامنے آنے والی صورتحال پر منحصر ہے۔",
+      en: "Book your slot one day before you bring the car and fix the package at the same time. We will give you the timing for your specific car when we quote it, it depends on the engine and on what we find once the work starts.",
+      ur: "گاڑی لانے سے ایک دن پہلے وقت لیں اور پیکیج بھی اسی وقت طے کر لیں۔ آپ کی گاڑی کا وقت ہم قیمت بتاتے وقت بتا دیں گے، یہ انجن پر اور کام شروع ہونے پر سامنے آنے والی صورتحال پر منحصر ہے۔",
     },
   },
   {
@@ -102,8 +102,8 @@ export const faqs: FaqItem[] = [
       ur: "آپ ادائیگی کے کون سے طریقے قبول کرتے ہیں؟",
     },
     answer: {
-      en: "Cash on delivery inside Lahore is confirmed. The full list of accepted methods is still to be confirmed with the shop — ask on WhatsApp and we will tell you exactly what works.",
-      ur: "لاہور کے اندر کیش آن ڈیلیوری دستیاب ہے۔ باقی طریقوں کی مکمل فہرست دکان سے تصدیق ہونا باقی ہے — واٹس ایپ پر پوچھ لیں، ہم بتا دیں گے۔",
+      en: "Cash on delivery inside Lahore is confirmed. The full list of accepted methods is still to be confirmed with the shop, ask on WhatsApp and we will tell you exactly what works.",
+      ur: "لاہور کے اندر کیش آن ڈیلیوری دستیاب ہے۔ باقی طریقوں کی مکمل فہرست دکان سے تصدیق ہونا باقی ہے، واٹس ایپ پر پوچھ لیں، ہم بتا دیں گے۔",
     },
     needsClient: true,
   },
@@ -114,8 +114,8 @@ export const faqs: FaqItem[] = [
       ur: "اگر پارٹ فٹ نہ ہو یا کام نہ کرے تو؟",
     },
     answer: {
-      en: "The road test and check warranties are there for exactly this. The detailed return and exchange policy is still to be confirmed with the shop — message us and we will deal with it directly.",
-      ur: "روڈ ٹیسٹ اور چیک وارنٹی اسی لیے ہیں۔ واپسی اور تبدیلی کی تفصیلی پالیسی دکان سے تصدیق ہونا باقی ہے — ہمیں میسج کریں، ہم براہ راست حل کر دیں گے۔",
+      en: "The road test and check warranties are there for exactly this. The detailed return and exchange policy is still to be confirmed with the shop, message us and we will deal with it directly.",
+      ur: "روڈ ٹیسٹ اور چیک وارنٹی اسی لیے ہیں۔ واپسی اور تبدیلی کی تفصیلی پالیسی دکان سے تصدیق ہونا باقی ہے، ہمیں میسج کریں، ہم براہ راست حل کر دیں گے۔",
     },
     needsClient: true,
   },

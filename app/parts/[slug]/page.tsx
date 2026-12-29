@@ -18,7 +18,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   if (!product) return pageMetadata({ title: "Part not found", description: "", path: "/parts" });
 
   return pageMetadata({
-    title: `${product.name.en} — Genuine Japanese Used, Lahore`,
+    title: `${product.name.en}: Genuine Japanese Used, Lahore`,
     description: product.shortDescription.en,
     path: `/parts/${product.slug}`,
     keywords: [

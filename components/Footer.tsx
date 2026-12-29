@@ -113,13 +113,23 @@ export default function Footer() {
           </div>
         </div>
 
-        <div className="mt-11 border-t border-white/10 pt-6">
+        <div className="mt-11 border-t border-white/10 pt-6 pb-20">
           <p className="text-[0.75rem] leading-relaxed text-navy-300">{t.footer.disclaimer}</p>
           <div className="mt-4 flex flex-col gap-2 text-[0.75rem] text-navy-300 sm:flex-row sm:items-center sm:justify-between">
             <p>
               © <span className="latin">{year}</span> {site.name}. {t.footer.rights}
             </p>
-            <p className="text-flag">{t.footer.demoNotice}</p>
+            <p>
+              {t.footer.builtBy}{" "}
+              <a
+                href="https://maltoki.dev"
+                target="_blank"
+                rel="noopener"
+                className="font-semibold text-white underline decoration-teal-300/60 underline-offset-4 hover:decoration-teal-300"
+              >
+                <span className="latin">Maltoki Dev</span>
+              </a>
+            </p>
           </div>
         </div>
       </Container>

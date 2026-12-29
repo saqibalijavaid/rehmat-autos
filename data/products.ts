@@ -24,10 +24,10 @@ export const products: Product[] = [
     category: "engines",
     makes: ["honda", "toyota", "daihatsu", "nissan"],
     fits: [
-      { en: "Honda — City, Civic, Fit, Vezel", ur: "ہونڈا — سٹی، سِوک، فٹ، ویزل" },
-      { en: "Toyota — Corolla, Vitz, Passo, Aqua", ur: "ٹویوٹا — کرولا، وٹز، پاسو، ایکوا" },
-      { en: "Daihatsu 660cc — Mira, Move, Cuore", ur: "ڈائی ہاٹسو 660cc — میرا، موو، کورے" },
-      { en: "Nissan 660cc — Dayz, Moco, Otti", ur: "نسان 660cc — ڈیز، موکو، اوتی" },
+      { en: "Honda: City, Civic, Fit, Vezel", ur: "ہونڈا، سٹی، سِوک، فٹ، ویزل" },
+      { en: "Toyota: Corolla, Vitz, Passo, Aqua", ur: "ٹویوٹا، کرولا، وٹز، پاسو، ایکوا" },
+      { en: "Daihatsu 660cc: Mira, Move, Cuore", ur: "ڈائی ہاٹسو 660cc، میرا، موو، کورے" },
+      { en: "Nissan 660cc: Dayz, Moco, Otti", ur: "نسان 660cc، ڈیز، موکو، اوتی" },
     ],
     shortDescription: {
       en: "Imported Japanese engine assemblies from 660cc to 1800cc, 2005–2025 models. Fitting available at our own workshop.",
@@ -35,12 +35,12 @@ export const products: Product[] = [
     },
     detail: [
       {
-        en: "Assemblies come in as pulled units — never opened and never repaired before sale. Send us your car's make, model and year on WhatsApp and we will send photos and a video of the actual unit before you commit to anything.",
-        ur: "انجن اسمبلیاں جاپان سے آنے کی حالت میں ہی فروخت ہوتی ہیں — نہ کھولی جاتی ہیں نہ مرمت کی جاتی ہیں۔ واٹس ایپ پر اپنی گاڑی کی کمپنی، ماڈل اور سال بھیجیں، ہم آپ کو اصل انجن کی تصویریں اور ویڈیو بھیج دیں گے۔",
+        en: "Assemblies come in as pulled units, never opened and never repaired before sale. Send us your car's make, model and year on WhatsApp and we will send photos and a video of the actual unit before you commit to anything.",
+        ur: "انجن اسمبلیاں جاپان سے آنے کی حالت میں ہی فروخت ہوتی ہیں، نہ کھولی جاتی ہیں نہ مرمت کی جاتی ہیں۔ واٹس ایپ پر اپنی گاڑی کی کمپنی، ماڈل اور سال بھیجیں، ہم آپ کو اصل انجن کی تصویریں اور ویڈیو بھیج دیں گے۔",
       },
       {
-        en: "Fitting is a separate service with two package options — see the engine swap section on the home page.",
-        ur: "فٹنگ الگ سروس ہے جس کے دو پیکیج ہیں — ہوم پیج پر انجن سویپ کا سیکشن دیکھیں۔",
+        en: "Fitting is a separate service with two package options, see the engine swap section on the home page.",
+        ur: "فٹنگ الگ سروس ہے جس کے دو پیکیج ہیں، ہوم پیج پر انجن سویپ کا سیکشن دیکھیں۔",
       },
     ],
     condition: CONDITION,
@@ -55,8 +55,8 @@ export const products: Product[] = [
     id: "p-daihatsu-suspension",
     slug: "daihatsu-660-suspension-assembly",
     name: {
-      en: "Daihatsu 660cc Suspension Assemblies — Mira / Move",
-      ur: "ڈائی ہاٹسو 660cc سسپنشن اسمبلی — میرا / موو",
+      en: "Daihatsu 660cc Suspension Assemblies: Mira / Move",
+      ur: "ڈائی ہاٹسو 660cc سسپنشن اسمبلی، میرا / موو",
     },
     category: "suspension",
     makes: ["daihatsu"],
@@ -107,8 +107,8 @@ export const products: Product[] = [
     id: "p-iridium-plugs",
     slug: "iridium-spark-plugs-honda-city-idsi",
     name: {
-      en: "Iridium Spark Plugs — Set of 4 / 8",
-      ur: "ایریڈیم سپارک پلگ — 4 / 8 کا سیٹ",
+      en: "Iridium Spark Plugs: Set of 4 / 8",
+      ur: "ایریڈیم سپارک پلگ، 4 / 8 کا سیٹ",
     },
     category: "ignition",
     makes: ["honda", "toyota", "suzuki", "daihatsu", "nissan"],
@@ -122,7 +122,7 @@ export const products: Product[] = [
     },
     detail: [
       {
-        en: "The i-DSI engine runs two plugs per cylinder, so it takes a set of eight — a common source of confusion when ordering. Tell us the engine on WhatsApp and we will confirm the right set before anything ships.",
+        en: "The i-DSI engine runs two plugs per cylinder, so it takes a set of eight, a common source of confusion when ordering. Tell us the engine on WhatsApp and we will confirm the right set before anything ships.",
         ur: "i-DSI انجن میں ہر سلنڈر کے دو پلگ ہوتے ہیں، یعنی آٹھ کا سیٹ درکار ہوتا ہے۔ واٹس ایپ پر انجن بتا دیں، ہم بھیجنے سے پہلے درست سیٹ کی تصدیق کر دیں گے۔",
       },
     ],
@@ -166,11 +166,11 @@ export const products: Product[] = [
     makes: ["toyota"],
     fits: [
       { en: "Toyota Corolla 1.3 VVT-i", ur: "ٹویوٹا کرولا 1.3 VVT-i" },
-      { en: "Other Toyota 1.3 VVT-i engines — confirm part number", ur: "دیگر ٹویوٹا 1.3 VVT-i انجن — پارٹ نمبر کی تصدیق کروا لیں" },
+      { en: "Other Toyota 1.3 VVT-i engines, confirm part number", ur: "دیگر ٹویوٹا 1.3 VVT-i انجن، پارٹ نمبر کی تصدیق کروا لیں" },
     ],
     shortDescription: {
-      en: "The VVT-i oil control valve (camshaft timing solenoid) for the 1.3 Corolla. Often mislabelled a 'VTEC sensor' — VTEC is a Honda system; this is the correct Toyota part.",
-      ur: "1.3 کرولا کے لیے VVT-i آئل کنٹرول والو (کیم شافٹ ٹائمنگ سولینائیڈ)۔ اسے غلطی سے 'VTEC سینسر' کہا جاتا ہے — VTEC ہونڈا کا سسٹم ہے، یہ ٹویوٹا کا درست پارٹ ہے۔",
+      en: "The VVT-i oil control valve (camshaft timing solenoid) for the 1.3 Corolla. Often mislabelled a 'VTEC sensor': VTEC is a Honda system; this is the correct Toyota part.",
+      ur: "1.3 کرولا کے لیے VVT-i آئل کنٹرول والو (کیم شافٹ ٹائمنگ سولینائیڈ)۔ اسے غلطی سے 'VTEC سینسر' کہا جاتا ہے، VTEC ہونڈا کا سسٹم ہے، یہ ٹویوٹا کا درست پارٹ ہے۔",
     },
     detail: [
       {
@@ -197,8 +197,8 @@ export const products: Product[] = [
       { en: "Honda, Toyota, Suzuki, Daihatsu, Nissan", ur: "ہونڈا، ٹویوٹا، سوزوکی، ڈائی ہاٹسو، نسان" },
     ],
     shortDescription: {
-      en: "Genuine Japanese oxygen sensors — the usual fix for a rich-running engine and a lit check-engine light.",
-      ur: "اصل جاپانی آکسیجن سینسر — انجن کے زیادہ پیٹرول پینے اور چیک انجن لائٹ کا عام حل۔",
+      en: "Genuine Japanese oxygen sensors, the usual fix for a rich-running engine and a lit check-engine light.",
+      ur: "اصل جاپانی آکسیجن سینسر، انجن کے زیادہ پیٹرول پینے اور چیک انجن لائٹ کا عام حل۔",
     },
     condition: CONDITION,
     image: "/images/parts/oxygen-sensor.svg",
@@ -260,8 +260,8 @@ export const products: Product[] = [
       { en: "Electric power steering racks for 660cc", ur: "660cc کے لیے الیکٹرک پاور اسٹیئرنگ ریک" },
     ],
     shortDescription: {
-      en: "Complete rack assemblies, sold as pulled — not stripped and re-sealed.",
-      ur: "مکمل ریک اسمبلی، جیسی نکلی ہے ویسی ہی — کھول کر دوبارہ بند نہیں کی جاتی۔",
+      en: "Complete rack assemblies, sold as pulled, not stripped and re-sealed.",
+      ur: "مکمل ریک اسمبلی، جیسی نکلی ہے ویسی ہی، کھول کر دوبارہ بند نہیں کی جاتی۔",
     },
     condition: CONDITION,
     image: "/images/parts/steering-rack.svg",
@@ -286,8 +286,8 @@ export const products: Product[] = [
       { en: "660cc to 1800cc petrol engines", ur: "660cc سے 1800cc پیٹرول انجن" },
     ],
     shortDescription: {
-      en: "Genuine Japanese engine accessories — starter motors and alternators, tested before they leave the shop.",
-      ur: "اصل جاپانی انجن ایکسیسریز — سیلف اور آلٹرنیٹر، دکان سے جانے سے پہلے چیک کیے جاتے ہیں۔",
+      en: "Genuine Japanese engine accessories, starter motors and alternators, tested before they leave the shop.",
+      ur: "اصل جاپانی انجن ایکسیسریز، سیلف اور آلٹرنیٹر، دکان سے جانے سے پہلے چیک کیے جاتے ہیں۔",
     },
     condition: CONDITION,
     image: "/images/parts/alternator.svg",
