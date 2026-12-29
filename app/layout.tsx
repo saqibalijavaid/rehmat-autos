@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Montserrat, Noto_Nastaliq_Urdu } from "next/font/google";
+import { Archivo, Noto_Nastaliq_Urdu, Public_Sans } from "next/font/google";
 import "./globals.css";
 
 import Header from "@/components/Header";
@@ -11,17 +11,17 @@ import PlaceholderLinks from "@/components/PlaceholderLinks";
 import { site } from "@/data/site";
 import { localBusinessJsonLd, targetKeywords } from "@/lib/seo";
 
-/** Headings. Loaded in the weights actually used — 600 and 700. */
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
+/** Headings. A plain grotesque with the weight of shop signage. */
+const archivo = Archivo({
+  variable: "--font-archivo",
   subsets: ["latin"],
   weight: ["600", "700"],
   display: "swap",
 });
 
 /** Body. */
-const inter = Inter({
-  variable: "--font-inter",
+const publicSans = Public_Sans({
+  variable: "--font-public-sans",
   subsets: ["latin"],
   weight: ["400", "500", "600"],
   display: "swap",
@@ -83,7 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
     <html
       lang="en"
       dir="ltr"
-      className={`${montserrat.variable} ${inter.variable} ${nastaliq.variable} h-full`}
+      className={`${archivo.variable} ${publicSans.variable} ${nastaliq.variable} h-full`}
     >
       <body className="flex min-h-full flex-col">
         <JsonLd data={localBusinessJsonLd()} />

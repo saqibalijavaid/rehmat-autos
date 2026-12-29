@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 /**
- * Social card, generated at build time. Navy, hairline grid, teal diamond —
+ * Social card, generated at build time. Plain navy, teal diamond,
  * the same language as the hero, so a shared link looks like the site.
  */
 /** Needed so `output: "export"` can write the PNG at build time. */
@@ -22,9 +22,6 @@ export default function OpengraphImage() {
           flexDirection: "column",
           justifyContent: "space-between",
           background: "#1b2a4a",
-          backgroundImage:
-            "linear-gradient(to right, rgba(255,255,255,0.055) 1px, transparent 1px), linear-gradient(to bottom, rgba(255,255,255,0.055) 1px, transparent 1px)",
-          backgroundSize: "44px 44px",
           padding: "80px 88px",
           fontFamily: "sans-serif",
         }}

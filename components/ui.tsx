@@ -65,17 +65,12 @@ export function SectionHead({
 }) {
   const head = tone === "light" ? "text-white" : "text-navy-800";
   const body = tone === "light" ? "text-navy-200" : "text-navy-500";
-  const rule = tone === "light" ? "bg-teal-400/50" : "bg-teal-500/55";
   return (
     <div className={`${align === "center" ? "mx-auto max-w-2xl text-center" : "max-w-2xl"} ${className}`}>
       {eyebrow ? <Eyebrow tone={tone}>{eyebrow}</Eyebrow> : null}
       <h2 className={`fluid-h2 mt-2.5 ${head}`}>
         {title}
       </h2>
-      <span
-        className={`mt-4 block h-px w-12 ${rule} ${align === "center" ? "mx-auto" : ""}`}
-        aria-hidden="true"
-      />
       {lead ? <p className={`mt-4 text-[0.95rem] leading-relaxed ${body}`}>{lead}</p> : null}
     </div>
   );

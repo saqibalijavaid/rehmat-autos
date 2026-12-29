@@ -1,20 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Oxygen sensor — placeholder">
-  <title>Oxygen sensor — placeholder</title>
-  <defs>
-    <pattern id="hatch" width="10" height="10" patternTransform="rotate(-45)" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="0" x2="0" y2="10" stroke="#e4e9ef" stroke-width="1"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-label="Oxygen sensor, photo to follow">
+  <title>Oxygen sensor, photo to follow</title>
   <rect width="800" height="600" fill="#f5f7f9"/>
-  <rect width="800" height="600" fill="url(#hatch)"/>
+  
   <rect x="0.5" y="0.5" width="799" height="599" fill="none" stroke="#dde3ea" stroke-width="1"/>
   <g transform="translate(300 174) scale(8.333333333333334)" fill="none" stroke="#94a5c0" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round">
     <path d="M11 2.9h2.6l.5 3.3h-3.6z"/><path d="M9.6 6.2h5.4v3.1H9.6zM10.6 9.3h3.4v3.2h-3.4z"/><path d="M12.3 12.5v3.1"/><path d="M8.4 18.6c1.6-2 6.1-2 7.7 0"/><path d="M6.2 21.1c2.6-3.2 9.9-3.2 12.5 0"/>
   </g>
-  <g font-family="Montserrat, Helvetica, Arial, sans-serif" text-anchor="middle">
+  <g font-family="Archivo, Helvetica, Arial, sans-serif" text-anchor="middle">
     <text x="400" y="428" font-size="26" font-weight="600" fill="#1b2a4a" letter-spacing="0.5">Oxygen sensor</text>
-    <text x="400" y="462" font-size="14" font-weight="600" fill="#b45309" letter-spacing="2.6">PHOTO TO FOLLOW</text>
+    <text x="400" y="462" font-size="14" font-weight="600" fill="#5d719a" letter-spacing="2.6">PHOTO TO FOLLOW</text>
   </g>
-  <path d="M28 28 h34 M28 28 v34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
-  <path d="M772 572 h-34 M772 572 v-34" stroke="#c3cedf" stroke-width="1.2" fill="none"/>
 </svg>

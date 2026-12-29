@@ -78,7 +78,7 @@ export default function ProductPageBody({ slug }: { slug: string }) {
               {[0, 1, 2].map((i) => (
                 <div
                   key={i}
-                  className="hatch flex aspect-4/3 items-center justify-center border border-dashed border-line-strong"
+                  className="flex aspect-4/3 items-center justify-center border border-line bg-surface-2"
                   aria-hidden="true"
                 >
                   <PartIcon

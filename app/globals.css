@@ -47,8 +47,8 @@
   --color-flag: #b45309;
   --color-flag-bg: #fef6e7;
 
-  --font-display: var(--font-montserrat), ui-sans-serif, system-ui, sans-serif;
-  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-archivo), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-public-sans), ui-sans-serif, system-ui, sans-serif;
   --font-urdu: var(--font-nastaliq), "Noto Nastaliq Urdu", serif;
 
   --radius-xs: 2px;
@@ -156,10 +156,9 @@
 
 @utility eyebrow {
   font-family: var(--font-display);
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   /* teal-700, not the brand teal-500 — small uppercase text needs the
      contrast. teal-500 is 3.3:1 on white; this is 6.9:1. */
   color: var(--color-teal-700);
@@ -167,10 +166,9 @@
 
 @utility eyebrow-light {
   font-family: var(--font-display);
-  font-size: 0.6875rem;
+  font-size: 0.8125rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
-  text-transform: uppercase;
+  letter-spacing: 0.01em;
   color: var(--color-teal-300);
 }
 
@@ -203,11 +201,8 @@
 
 /* Reveal-on-scroll, kept to opacity + 8px so it never feels like a template. */
 @utility reveal {
-  opacity: 0;
-  transform: translateY(8px);
-  transition:
-    opacity 0.5s var(--ease-out-soft),
-    transform 0.5s var(--ease-out-soft);
+  /* Content is simply there. No fade-in on scroll. */
+  opacity: 1;
 }
 
 @utility reveal-in {
